@@ -1,0 +1,88 @@
+*{
+    margin: 0 auto;
+}
+
+.body{
+    min-height: 98vh;
+    width: 95vw;
+    /* border-width: 2px; */
+    /* border-color: black; */
+    /* border-style: solid; */
+    margin-top: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app{
+    border: 2px solid black;
+    width: 50%;
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+    /* flex-basis: 200px; */
+    font-size: 20vw;
+}
+
+.display{
+    padding: 1.25rem;
+    border: 1px solid;
+    margin: 2px;
+    /* flex-shrink: 1; */
+    text-align: right;
+    font-size: 50%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.inputDisplay{
+    margin-bottom: 1px;
+}
+
+.inputDisplay, .outputDisplay{
+    /* border: 1px, solid; */
+    display: inline-block;
+    width: 100%;
+    overflow: hidden;
+    /* overscroll-behavior: contain; */
+}
+
+.section{
+display: flex;
+/* border: 1px solid; */
+margin: 2px;
+gap: 1px;
+}
+
+.buttons{
+    /* flex-grow: 1; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.button{
+    min-height: 5%;
+    width: 20%;
+    margin: 2px;
+    font-size: 20%;
+}
+
+.operator_buttons{
+    display: flex;
+    flex-direction: column;
+    /* flex-basis: 10px; */
+    gap: 2px;
+}
+
+.operator{
+    width: 100%;
+    min-height: 5%;
+    /* margin-bottom: 1px; */
+    font-size: 20%;
+}
+
+button[value="="]{
+    background-color: red;
+}
